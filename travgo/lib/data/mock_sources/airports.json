@@ -1,0 +1,62 @@
+[
+  {
+    "code": "CGK",
+    "city": "Jakarta",
+    "name": "Bandara Internasional Soekarno-Hatta",
+    "country": "Indonesia"
+  },
+  {
+    "code": "DPS",
+    "city": "Bali (Denpasar)",
+    "name": "Bandara Internasional I Gusti Ngurah Rai",
+    "country": "Indonesia"
+  },
+  {
+    "code": "SUB",
+    "city": "Surabaya",
+    "name": "Bandara Internasional Juanda",
+    "country": "Indonesia"
+  },
+  {
+    "code": "KNO",
+    "city": "Medan",
+    "name": "Bandara Internasional Kualanamu",
+    "country": "Indonesia"
+  },
+  {
+    "code": "YIA",
+    "city": "Yogyakarta",
+    "name": "Bandara Internasional Yogyakarta",
+    "country": "Indonesia"
+  },
+  {
+    "code": "SIN",
+    "city": "Singapura",
+    "name": "Bandara Internasional Changi",
+    "country": "Singapura"
+  },
+  {
+    "code": "UPG",
+    "city": "Makassar",
+    "name": "Bandara Internasional Sultan Hasanuddin",
+    "country": "Indonesia"
+  },
+  {
+    "code": "BPN",
+    "city": "Balikpapan",
+    "name": "Bandara Internasional SAMS Sepinggan",
+    "country": "Indonesia"
+  },
+  {
+    "code": "LOP",
+    "city": "Lombok",
+    "name": "Bandara Internasional Zainuddin Abdul Madjid",
+    "country": "Indonesia"
+  },
+  {
+    "code": "HLP",
+    "city": "Jakarta",
+    "name": "Bandara Halim Perdanakusuma",
+    "country": "Indonesia"
+  }
+]

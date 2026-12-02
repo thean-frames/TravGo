@@ -1,0 +1,614 @@
+[
+  {
+    "id": "HT001",
+    "name": "The Mulia Resort & Villas Nusa Dua",
+    "city": "Bali",
+    "area": "Nusa Dua",
+    "address": "Jl. Raya Nusa Dua Selatan, Kawasan Sawangan, Nusa Dua, Bali",
+    "starRating": 5,
+    "reviewScore": 9.3,
+    "reviewLabel": "Luar Biasa",
+    "reviewCount": 2480,
+    "distanceFromCenterKm": 2.4,
+    "pricePerNight": 2650000,
+    "originalPricePerNight": 3200000,
+    "promoBadge": "Hemat 17%",
+    "isRefundable": true,
+    "description": "Resor tepi pantai mewah di Nusa Dua dengan kolam renang infinity menghadap Samudra Hindia, akses langsung ke pantai berpasir putih, serta layanan spa kelas dunia.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Spa", "Gym", "Akses Pantai"],
+    "latitude": -8.8152,
+    "longitude": 115.2219,
+    "nearbyLandmarks": ["Pantai Geger (0.4 km)", "Bali Collection (2.5 km)", "Waterblow Nusa Dua (3.1 km)"],
+    "themeColorHex": "#0E7490",
+    "photos": [
+      {"title": "Infinity Pool Tepi Pantai", "subtitle": "Pemandangan Samudra Hindia", "palette": ["#0284C7", "#38BDF8"]},
+      {"title": "Kamar Deluxe Lagoon", "subtitle": "Balkon Pribadi Luas", "palette": ["#0369A1", "#0EA5E9"]},
+      {"title": "Restoran Tepi Laut", "subtitle": "Sarapan Internasional", "palette": ["#0F766E", "#2DD4BF"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM001-1",
+        "name": "Deluxe Garden View",
+        "bedType": "1 King Bed atau 2 Twin Bed",
+        "sizeSqm": 57,
+        "maxGuests": 2,
+        "pricePerNight": 2650000,
+        "breakfastPrice": 280000,
+        "isRefundable": true,
+        "amenities": ["Balkon Pribadi", "Bathtub Marmer", "WiFi Kecepatan Tinggi"]
+      },
+      {
+        "id": "RM001-2",
+        "name": "Royal Ocean Suite",
+        "bedType": "1 Super King Bed",
+        "sizeSqm": 83,
+        "maxGuests": 3,
+        "pricePerNight": 3950000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Pemandangan Laut", "Akses Lounge VIP", "Bathtub & Rain Shower", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT002",
+    "name": "Padma Resort Legian",
+    "city": "Bali",
+    "area": "Legian",
+    "address": "Jl. Padma No. 1, Legian, Kuta, Kabupaten Badung, Bali",
+    "starRating": 5,
+    "reviewScore": 9.1,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 3120,
+    "distanceFromCenterKm": 0.9,
+    "pricePerNight": 2150000,
+    "originalPricePerNight": 2550000,
+    "promoBadge": "Favorit Keluarga",
+    "isRefundable": true,
+    "description": "Resor ramah keluarga di jantung Legian dengan taman tropis seluas 6,8 hektar, empat kolam renang laguna, klub anak, dan pemandangan matahari terbenam yang memukau.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Klub Anak", "Spa"],
+    "latitude": -8.7042,
+    "longitude": 115.1667,
+    "nearbyLandmarks": ["Pantai Legian (0.1 km)", "Beachwalk Mall (1.8 km)", "Seminyak Square (2.7 km)"],
+    "themeColorHex": "#0F766E",
+    "photos": [
+      {"title": "Lagoon Pool Tropis", "subtitle": "Area Berenang Keluarga", "palette": ["#0D9488", "#5EEAD4"]},
+      {"title": "Kamar Deluxe Chalet", "subtitle": "Sentuhan Arsitektur Bali", "palette": ["#115E59", "#14B8A6"]},
+      {"title": "Sunset Lounge", "subtitle": "Menghadap Pantai Legian", "palette": ["#EA580C", "#FDBA74"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM002-1",
+        "name": "Deluxe Room",
+        "bedType": "1 King Bed",
+        "sizeSqm": 42,
+        "maxGuests": 2,
+        "pricePerNight": 2150000,
+        "breakfastPrice": 220000,
+        "isRefundable": true,
+        "amenities": ["Teras Taman", "Smart TV 50\"", "Pembuat Kopi Espresso"]
+      },
+      {
+        "id": "RM002-2",
+        "name": "Premier Family Suite",
+        "bedType": "1 King Bed + 2 Twin Bed",
+        "sizeSqm": 76,
+        "maxGuests": 4,
+        "pricePerNight": 3400000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["2 Kamar Terhubung", "Akses Kolam Laguna", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT003",
+    "name": "Alila Seminyak",
+    "city": "Bali",
+    "area": "Seminyak",
+    "address": "Jl. Taman Ganesha No. 9, Petitenget, Kerobokan Kelod, Bali",
+    "starRating": 5,
+    "reviewScore": 8.9,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 1490,
+    "distanceFromCenterKm": 1.3,
+    "pricePerNight": 2480000,
+    "originalPricePerNight": 2850000,
+    "promoBadge": "Gratis Pembatalan",
+    "isRefundable": true,
+    "description": "Hotel butik kontemporer di tepi pantai Seminyak yang memadukan desain ramah lingkungan dengan kemewahan modern serta akses mudah ke kafe dan butik populer.",
+    "facilities": ["WiFi", "Kolam Renang", "Parkir", "Gym", "Bar Tepi Pantai"],
+    "latitude": -8.6805,
+    "longitude": 115.1511,
+    "nearbyLandmarks": ["Pantai Petitenget (0.2 km)", "Ku De Ta (0.6 km)", "Seminyak Village (0.9 km)"],
+    "themeColorHex": "#0369A1",
+    "photos": [
+      {"title": "Beachfront Pool", "subtitle": "Santai Tepi Laut", "palette": ["#0369A1", "#38BDF8"]},
+      {"title": "Deluxe Suite Modern", "subtitle": "Desain Minimalis Hangat", "palette": ["#334155", "#64748B"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM003-1",
+        "name": "Deluxe Room",
+        "bedType": "1 King Bed",
+        "sizeSqm": 46,
+        "maxGuests": 2,
+        "pricePerNight": 2480000,
+        "breakfastPrice": 250000,
+        "isRefundable": true,
+        "amenities": ["Rain Shower", "WiFi Cepat", "Area Kerja"]
+      },
+      {
+        "id": "RM003-2",
+        "name": "Ocean View Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 72,
+        "maxGuests": 3,
+        "pricePerNight": 3790000,
+        "breakfastPrice": 250000,
+        "isRefundable": true,
+        "amenities": ["Balkon Menghadap Laut", "Ruang Tamu Terpisah", "Bathtub"]
+      }
+    ]
+  },
+  {
+    "id": "HT004",
+    "name": "Hotel Indonesia Kempinski Jakarta",
+    "city": "Jakarta",
+    "area": "Thamrin",
+    "address": "Jl. M.H. Thamrin No. 1, Menteng, Jakarta Pusat",
+    "starRating": 5,
+    "reviewScore": 9.2,
+    "reviewLabel": "Luar Biasa",
+    "reviewCount": 2840,
+    "distanceFromCenterKm": 0.2,
+    "pricePerNight": 2750000,
+    "originalPricePerNight": 3100000,
+    "promoBadge": "Lokasi Terbaik",
+    "isRefundable": true,
+    "description": "Ikon perhotelan bintang lima tepat di Bundaran HI dengan akses langsung ke Grand Indonesia Mall, kolam renang rooftop, dan restoran bergengsi.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Gym", "Spa"],
+    "latitude": -6.1950,
+    "longitude": 106.8226,
+    "nearbyLandmarks": ["Bundaran HI (0.1 km)", "Grand Indonesia (0.1 km)", "Stasiun MRT Bundaran HI (0.2 km)"],
+    "themeColorHex": "#1D4ED8",
+    "photos": [
+      {"title": "Sky Pool Bundaran HI", "subtitle": "Panorama Jakarta Pusat", "palette": ["#1E40AF", "#60A5FA"]},
+      {"title": "Grand Deluxe Thamrin", "subtitle": "Kenyamanan Bisnis & Keluarga", "palette": ["#1E293B", "#475569"]},
+      {"title": "Lobby Heritage", "subtitle": "Arsitektur Ikonik", "palette": ["#7C2D12", "#F59E0B"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM004-1",
+        "name": "Deluxe Room",
+        "bedType": "1 King Bed",
+        "sizeSqm": 44,
+        "maxGuests": 2,
+        "pricePerNight": 2750000,
+        "breakfastPrice": 260000,
+        "isRefundable": true,
+        "amenities": ["Pemandangan Kota", "Meja Kerja Eksekutif", "Bathtub & Shower"]
+      },
+      {
+        "id": "RM004-2",
+        "name": "Salon Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 74,
+        "maxGuests": 3,
+        "pricePerNight": 4200000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Akses Executive Lounge", "Ruang Tamu Luas", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT005",
+    "name": "Ashley Wahid Hasyim Jakarta",
+    "city": "Jakarta",
+    "area": "Menteng",
+    "address": "Jl. K.H. Wahid Hasyim No. 73-75, Menteng, Jakarta Pusat",
+    "starRating": 4,
+    "reviewScore": 8.7,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 1920,
+    "distanceFromCenterKm": 0.8,
+    "pricePerNight": 780000,
+    "originalPricePerNight": 950000,
+    "promoBadge": "Hemat 18%",
+    "isRefundable": true,
+    "description": "Hotel butik strategis di pusat kuliner Sabang dan Menteng, cocok untuk pelancong spontan maupun perjalanan bisnis singkat dengan harga bersahabat.",
+    "facilities": ["WiFi", "Sarapan Gratis", "Parkir", "Gym"],
+    "latitude": -6.1874,
+    "longitude": 106.8270,
+    "nearbyLandmarks": ["Jl. Sabang Kuliner (0.2 km)", "Sarinah (0.4 km)", "Monas (1.6 km)"],
+    "themeColorHex": "#2563EB",
+    "photos": [
+      {"title": "Kamar Deluxe Urban", "subtitle": "Nyaman & Modern", "palette": ["#1D4ED8", "#93C5FD"]},
+      {"title": "Bistro Wahid Hasyim", "subtitle": "Sarapan Prasmanan", "palette": ["#374151", "#9CA3AF"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM005-1",
+        "name": "Superior Deluxe",
+        "bedType": "1 Queen Bed",
+        "sizeSqm": 24,
+        "maxGuests": 2,
+        "pricePerNight": 780000,
+        "breakfastPrice": 110000,
+        "isRefundable": true,
+        "amenities": ["WiFi Cepat", "Smart TV", "Brankas Laptop"]
+      },
+      {
+        "id": "RM005-2",
+        "name": "Executive Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 36,
+        "maxGuests": 3,
+        "pricePerNight": 1190000,
+        "breakfastPrice": 110000,
+        "isRefundable": true,
+        "amenities": ["Sofa Santai", "Mesin Kopi", "Bathrobe"]
+      }
+    ]
+  },
+  {
+    "id": "HT006",
+    "name": "ARTOTEL Suites Mangkuluhur Jakarta",
+    "city": "Jakarta",
+    "area": "Semanggi",
+    "address": "Jl. Gatot Subroto Kav. 2-3, Karet Semanggi, Jakarta Selatan",
+    "starRating": 5,
+    "reviewScore": 8.8,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 1650,
+    "distanceFromCenterKm": 2.9,
+    "pricePerNight": 1290000,
+    "originalPricePerNight": 1550000,
+    "promoBadge": "Staycation Promo",
+    "isRefundable": false,
+    "description": "Hotel seni modern di koridor Gatot Subroto dengan kamar luas, kolam renang outdoor asri, dan akses cepat ke kawasan bisnis SCBD.",
+    "facilities": ["WiFi", "Kolam Renang", "Parkir", "Gym"],
+    "latitude": -6.2202,
+    "longitude": 106.8148,
+    "nearbyLandmarks": ["Plaza Semanggi (0.3 km)", "SCBD (1.1 km)", "GBK Senayan (1.9 km)"],
+    "themeColorHex": "#4338CA",
+    "photos": [
+      {"title": "Kolam Renang Taman", "subtitle": "Oase di Tengah Kota", "palette": ["#0F766E", "#34D399"]},
+      {"title": "Artsy Studio Suite", "subtitle": "Interior Kontemporer", "palette": ["#4338CA", "#818CF8"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM006-1",
+        "name": "Deluxe Artsy Room",
+        "bedType": "1 King Bed",
+        "sizeSqm": 38,
+        "maxGuests": 2,
+        "pricePerNight": 1290000,
+        "breakfastPrice": 165000,
+        "isRefundable": false,
+        "amenities": ["Karya Seni Lokal", "Bathtub", "WiFi Cepat"]
+      },
+      {
+        "id": "RM006-2",
+        "name": "Smart Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 58,
+        "maxGuests": 3,
+        "pricePerNight": 1850000,
+        "breakfastPrice": 165000,
+        "isRefundable": true,
+        "amenities": ["Ruang Tamu", "Pantry Mini", "Check-out Fleksibel"]
+      }
+    ]
+  },
+  {
+    "id": "HT007",
+    "name": "The Phoenix Hotel Yogyakarta",
+    "city": "Yogyakarta",
+    "area": "Tugu / Malioboro",
+    "address": "Jl. Jenderal Sudirman No. 9, Cokrodiningratan, Yogyakarta",
+    "starRating": 5,
+    "reviewScore": 9.0,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 2110,
+    "distanceFromCenterKm": 0.7,
+    "pricePerNight": 1350000,
+    "originalPricePerNight": 1600000,
+    "promoBadge": "Heritage Pilihan",
+    "isRefundable": true,
+    "description": "Bangunan kolonial bersejarah tahun 1918 yang dipugar elegan, hanya beberapa menit dari Tugu Jogja dan Jalan Malioboro dengan halaman kolam renang tenang.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Spa"],
+    "latitude": -7.7829,
+    "longitude": 110.3688,
+    "nearbyLandmarks": ["Tugu Yogyakarta (0.2 km)", "Jl. Malioboro (1.1 km)", "Stasiun Tugu (1.3 km)"],
+    "themeColorHex": "#B45309",
+    "photos": [
+      {"title": "Courtyard Pool Heritage", "subtitle": "Nuansa Klasik Jawa-Eropa", "palette": ["#92400E", "#FBBF24"]},
+      {"title": "Superior Heritage Room", "subtitle": "Balkon Menghadap Taman", "palette": ["#78350F", "#D97706"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM007-1",
+        "name": "Deluxe Legacy Room",
+        "bedType": "1 King Bed atau 2 Twin Bed",
+        "sizeSqm": 34,
+        "maxGuests": 2,
+        "pricePerNight": 1350000,
+        "breakfastPrice": 175000,
+        "isRefundable": true,
+        "amenities": ["Interior Klasik", "Balkon", "WiFi Gratis"]
+      },
+      {
+        "id": "RM007-2",
+        "name": "Phoenix Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 62,
+        "maxGuests": 3,
+        "pricePerNight": 2250000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Ruang Duduk Terpisah", "Bathtub Antik", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT008",
+    "name": "Tentrem Hotel Yogyakarta",
+    "city": "Yogyakarta",
+    "area": "Jetis",
+    "address": "Jl. P. Mangkubumi No. 72A, Cokrodiningratan, Yogyakarta",
+    "starRating": 5,
+    "reviewScore": 9.4,
+    "reviewLabel": "Luar Biasa",
+    "reviewCount": 2760,
+    "distanceFromCenterKm": 1.1,
+    "pricePerNight": 1950000,
+    "originalPricePerNight": 2300000,
+    "promoBadge": "Rating Tertinggi",
+    "isRefundable": true,
+    "description": "Kemewahan berpadu kehangatan budaya Jawa di Yogyakarta, lengkap dengan kolam renang luas, taman bermain anak, serta kuliner otentik kelas atas.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Gym", "Spa"],
+    "latitude": -7.7736,
+    "longitude": 110.3687,
+    "nearbyLandmarks": ["Tugu Yogyakarta (0.9 km)", "Malioboro (1.8 km)", "UGM (1.9 km)"],
+    "themeColorHex": "#047857",
+    "photos": [
+      {"title": "Kolam Utama Tentrem", "subtitle": "Dikelilingi Taman Tropis", "palette": ["#065F46", "#34D399"]},
+      {"title": "Deluxe Premier Room", "subtitle": "Luas & Menenangkan", "palette": ["#0F766E", "#2DD4BF"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM008-1",
+        "name": "Deluxe Room",
+        "bedType": "1 King Bed",
+        "sizeSqm": 40,
+        "maxGuests": 2,
+        "pricePerNight": 1950000,
+        "breakfastPrice": 210000,
+        "isRefundable": true,
+        "amenities": ["Smart TV 55\"", "Sofa Santai", "Bathtub & Shower"]
+      },
+      {
+        "id": "RM008-2",
+        "name": "Executive Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 80,
+        "maxGuests": 4,
+        "pricePerNight": 3350000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Akses Lounge Eksekutif", "Ruang Keluarga", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT009",
+    "name": "Yello Hotel Malioboro",
+    "city": "Yogyakarta",
+    "area": "Malioboro",
+    "address": "Jl. Sosrowijayan No. 23, Gedong Tengen, Yogyakarta",
+    "starRating": 3,
+    "reviewScore": 8.5,
+    "reviewLabel": "Sangat Bagus",
+    "reviewCount": 1340,
+    "distanceFromCenterKm": 0.4,
+    "pricePerNight": 545000,
+    "originalPricePerNight": 680000,
+    "promoBadge": "Hemat 20%",
+    "isRefundable": true,
+    "description": "Hotel penuh energi bertema seni urban tepat di dekat Malioboro dan Stasiun Tugu, dilengkapi gaming station dan spot foto kreatif.",
+    "facilities": ["WiFi", "Parkir", "Sarapan Gratis"],
+    "latitude": -7.7905,
+    "longitude": 110.3638,
+    "nearbyLandmarks": ["Jl. Malioboro (0.2 km)", "Stasiun Tugu (0.3 km)", "Pasar Beringharjo (0.9 km)"],
+    "themeColorHex": "#CA8A04",
+    "photos": [
+      {"title": "Yello Urban Room", "subtitle": "Cerah & Fungsional", "palette": ["#CA8A04", "#FACC15"]},
+      {"title": "Netzone & Chill Area", "subtitle": "Workspace 24 Jam", "palette": ["#1E293B", "#64748B"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM009-1",
+        "name": "Deluxe Street Art",
+        "bedType": "1 Queen Bed",
+        "sizeSqm": 20,
+        "maxGuests": 2,
+        "pricePerNight": 545000,
+        "breakfastPrice": 85000,
+        "isRefundable": true,
+        "amenities": ["WiFi Super Cepat", "USB Port", "Rain Shower"]
+      },
+      {
+        "id": "RM009-2",
+        "name": "Yello Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 32,
+        "maxGuests": 3,
+        "pricePerNight": 845000,
+        "breakfastPrice": 85000,
+        "isRefundable": true,
+        "amenities": ["Area Sofa", "Pemandangan Kota", "Late Check-out"]
+      }
+    ]
+  },
+  {
+    "id": "HT010",
+    "name": "Marina Bay Sands Singapore",
+    "city": "Singapura",
+    "area": "Marina Bay",
+    "address": "10 Bayfront Avenue, Singapore 018956",
+    "starRating": 5,
+    "reviewScore": 9.3,
+    "reviewLabel": "Luar Biasa",
+    "reviewCount": 4890,
+    "distanceFromCenterKm": 0.5,
+    "pricePerNight": 6850000,
+    "originalPricePerNight": 7600000,
+    "promoBadge": "Ikon Singapura",
+    "isRefundable": true,
+    "description": "Resor terpadu ikonik dunia dengan akses eksklusif ke Sands SkyPark Infinity Pool di lantai 57, pusat perbelanjaan The Shoppes, serta Gardens by the Bay.",
+    "facilities": ["WiFi", "Kolam Renang", "Parkir", "Gym", "Spa", "SkyPark"],
+    "latitude": 1.2834,
+    "longitude": 103.8607,
+    "nearbyLandmarks": ["Gardens by the Bay (0.4 km)", "ArtScience Museum (0.3 km)", "Merlion Park (1.2 km)"],
+    "themeColorHex": "#0284C7",
+    "photos": [
+      {"title": "SkyPark Infinity Pool", "subtitle": "Lantai 57 Panorama Marina", "palette": ["#0284C7", "#38BDF8"]},
+      {"title": "Sands Premier Room", "subtitle": "Jendela Lantai ke Langit-langit", "palette": ["#1E293B", "#475569"]},
+      {"title": "Bayfront View Night", "subtitle": "Gemuruh Lampu Kota", "palette": ["#312E81", "#6366F1"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM010-1",
+        "name": "Deluxe City View",
+        "bedType": "1 King Bed atau 2 Double Bed",
+        "sizeSqm": 47,
+        "maxGuests": 3,
+        "pricePerNight": 6850000,
+        "breakfastPrice": 520000,
+        "isRefundable": true,
+        "amenities": ["Akses Infinity Pool", "Balkon", "Bathtub Mewah"]
+      },
+      {
+        "id": "RM010-2",
+        "name": "Sands Family Suite",
+        "bedType": "1 King Bed + Sofa Bed",
+        "sizeSqm": 94,
+        "maxGuests": 4,
+        "pricePerNight": 11200000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Akses Club55", "Pemandangan Gardens by the Bay", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT011",
+    "name": "PARKROYAL COLLECTION Pickering",
+    "city": "Singapura",
+    "area": "Chinatown / Clarke Quay",
+    "address": "3 Upper Pickering Street, Singapore 058289",
+    "starRating": 5,
+    "reviewScore": 9.0,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 2150,
+    "distanceFromCenterKm": 0.9,
+    "pricePerNight": 4150000,
+    "originalPricePerNight": 4750000,
+    "promoBadge": "Eco Luxury",
+    "isRefundable": true,
+    "description": "Hotel berkonsep hotel-in-a-garden pemenang penghargaan dengan taman bertingkat hijau, kolam renang sangkar burung ikonik, dan lokasi dekat MRT Chinatown.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Gym", "Parkir"],
+    "latitude": 1.2856,
+    "longitude": 103.8460,
+    "nearbyLandmarks": ["MRT Chinatown (0.3 km)", "Clarke Quay (0.4 km)", "Singapore River (0.5 km)"],
+    "themeColorHex": "#15803D",
+    "photos": [
+      {"title": "Sky Garden & Pool", "subtitle": "Cabana Ikonik", "palette": ["#15803D", "#4ADE80"]},
+      {"title": "Urban Garden Deluxe", "subtitle": "Material Kayu Alami", "palette": ["#3F6212", "#84CC16"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM011-1",
+        "name": "Urban Deluxe",
+        "bedType": "1 King Bed",
+        "sizeSqm": 32,
+        "maxGuests": 2,
+        "pricePerNight": 4150000,
+        "breakfastPrice": 390000,
+        "isRefundable": true,
+        "amenities": ["Jendela Panorama", "Air Minum Saring", "WiFi Cepat"]
+      },
+      {
+        "id": "RM011-2",
+        "name": "Lifestyle Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 56,
+        "maxGuests": 3,
+        "pricePerNight": 5950000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["COLLECTION Club Access", "Ruang Tamu", "Termasuk Sarapan"]
+      }
+    ]
+  },
+  {
+    "id": "HT012",
+    "name": "Hotel Majapahit Surabaya",
+    "city": "Surabaya",
+    "area": "Genteng",
+    "address": "Jl. Tunjungan No. 65, Genteng, Surabaya, Jawa Timur",
+    "starRating": 5,
+    "reviewScore": 9.1,
+    "reviewLabel": "Mengesankan",
+    "reviewCount": 1780,
+    "distanceFromCenterKm": 0.3,
+    "pricePerNight": 1420000,
+    "originalPricePerNight": 1700000,
+    "promoBadge": "Heritage Bintang 5",
+    "isRefundable": true,
+    "description": "Hotel warisan sejarah tahun 1910 di Jalan Tunjungan yang memadukan taman bergaya klasik yang tenang dengan kamar suite mewah bernuansa kolonial.",
+    "facilities": ["WiFi", "Kolam Renang", "Sarapan Gratis", "Parkir", "Spa"],
+    "latitude": -7.2597,
+    "longitude": 112.7393,
+    "nearbyLandmarks": ["Tunjungan Plaza (0.3 km)", "Alun-Alun Surabaya (0.7 km)", "Stasiun Gubeng (1.8 km)"],
+    "themeColorHex": "#0E7490",
+    "photos": [
+      {"title": "Taman & Kolam Klasik", "subtitle": "Suasana Tenang Pusat Kota", "palette": ["#0F766E", "#5EEAD4"]},
+      {"title": "Garden Terrace Suite", "subtitle": "Interior Kayu Jati Elegan", "palette": ["#78350F", "#D97706"]}
+    ],
+    "rooms": [
+      {
+        "id": "RM012-1",
+        "name": "Deluxe Garden",
+        "bedType": "1 King Bed",
+        "sizeSqm": 41,
+        "maxGuests": 2,
+        "pricePerNight": 1420000,
+        "breakfastPrice": 180000,
+        "isRefundable": true,
+        "amenities": ["Teras Taman", "Bathtub", "WiFi Cepat"]
+      },
+      {
+        "id": "RM012-2",
+        "name": "Majapahit Suite",
+        "bedType": "1 King Bed",
+        "sizeSqm": 70,
+        "maxGuests": 3,
+        "pricePerNight": 2380000,
+        "breakfastPrice": 0,
+        "breakfastIncludedByDefault": true,
+        "isRefundable": true,
+        "amenities": ["Ruang Tamu Klasik", "Pelayanan Butler", "Termasuk Sarapan"]
+      }
+    ]
+  }
+]
